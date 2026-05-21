@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to right,#f5f0e8,#ede3d4);
+    min-height:100vh;
+    padding:30px;
+    color:#5c4033;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    background:#fffaf3;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:
+    0 8px 20px rgba(92,64,51,0.2);
+}
+
+h1,h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#6b4f3c;
+    letter-spacing:1px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 18px;
+    text-decoration:none;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:15px;
+    font-weight:bold;
+}
+
+.btn-add{
+    background:#8b6f47;
+    color:white;
+}
+
+.btn-add:hover{
+    background:#6d5638;
+}
+
+.btn-edit{
+    background:#b08968;
+    color:white;
+}
+
+.btn-edit:hover{
+    background:#967252;
+}
+
+.btn-delete{
+    background:#a26769;
+    color:white;
+}
+
+.btn-delete:hover{
+    background:#874f52;
+}
+
+.btn-back{
+    background:#8d8d8d;
+    color:white;
+}
+
+.btn-back:hover{
+    background:#737373;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+th{
+    background:#8b6f47;
+    color:white;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+}
+
+tr{
+    background:#fff;
+    transition:0.3s;
+}
+
+tr:nth-child(even){
+    background:#f5ede2;
+}
+
+tr:hover{
+    background:#ece0d1;
+}
+
+input,select{
+    width:100%;
+    padding:14px;
+    border:1px solid #d3c4b3;
+    border-radius:10px;
+    margin-bottom:18px;
+    font-size:15px;
+    background:#fffdf9;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#8b6f47;
+    box-shadow:0 0 8px rgba(139,111,71,0.3);
+}
+
+.form-buttons{
+    display:flex;
+    gap:10px;
+}
+
+.form-buttons button,
+.form-buttons a{
+    flex:1;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+.container{
+    width:100%;
+}
+
+}
